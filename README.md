@@ -93,6 +93,7 @@ in
 
 - `homeManager`
   - `default`
+  - `herdr-desktop`
   - `meta`
   - `snekcheck`
 
